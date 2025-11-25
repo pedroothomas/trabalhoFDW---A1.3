@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chapecó Reparos</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-white bg-white">
+  <div class="container-fluid">
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+      <img src="img/logo3.png" alt="Logo" height="40" class="me-2">
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#servicos">Serviços</a></li>
+        <li class="nav-item"><a class="nav-link" href="#empresa">Empresa</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+        <li class="nav-item"><a class="nav-link" href="#depoimentos">Depoimentos</a></li>
+        <li class="nav-item"><a class="nav-link login-btn" href="login.html">Login</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div id="carouselP" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="img/c1.png" class="d-block w-100" alt="Imagem 1">
+    </div>
+    <div class="carousel-item">
+      <img src="img/c2.png" class="d-block w-100" alt="Imagem 2">
+    </div>
+    <div class="carousel-item">
+      <img src="img/c3.png" class="d-block w-100" alt="Imagem 3">
+    </div>
+    <div class="carousel-item">
+      <img src="img/c4.png" class="d-block w-100" alt="Imagem 4">
+    </div>
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselP" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselP" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+<section id="servicos" class="container my-5">
+  <h2 class="text-center mb-4">Nossos Serviços</h2>
+
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card">
+        <img src="img/s1.png" class="card-img-top" alt="Reparo de sapatos">
+        <div class="card-body">
+          <h5 class="card-title">Reparo de sapatos</h5>
+          <p class="card-text">💲 Valor a combinar!</p>
+          <a href="servico1.html" class="btn btn-danger mt-3">Mais detalhes</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card">
+        <img src="img/s2.png" class="card-img-top" alt="Serviços de costura">
+        <div class="card-body">
+          <h5 class="card-title">Serviços de costura</h5>
+          <p class="card-text">💲 Valor a combinar!</p>
+          <a href="servico2.html" class="btn btn-danger mt-3">Mais detalhes</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card">
+        <img src="img/s3.png" class="card-img-top" alt="Ajustes de roupas">
+        <div class="card-body">
+          <h5 class="card-title">Ajustes de roupas</h5>
+          <p class="card-text">💲 Valor a combinar!</p>
+          <a href="servico3.html" class="btn btn-danger mt-3">Mais detalhes</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="empresa" class="bg-light py-5">
+  <div class="container">
+    <h2 class="text-center mb-4" style="color:black;">Sobre a Empresa</h2>
+    <p class="text-center" style="color:black;">
+      A Chapecó Reparos nasceu da paixão em preservar histórias através de pequenos detalhes. Fundada em Chapecó por uma família dedicada à arte da sapataria e da costura, a empresa surgiu com o propósito de oferecer soluções que unem tradição e qualidade. Inspirada no cuidado manual de gerações passadas, cada conserto realizado carrega muita técnica.
+    </p>
+    <p class="text-center" style="color:black;">
+      <strong>Av. Nereu Ramos, 3777D - Seminário, Chapecó - SC, 89813-000</strong>
+    </p>
+    <div class="text-center">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3530.202314846716!2d-52.61653462392321!3d-27.098103376645304!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94e4f4d455555555%3A0x1f2ad896f37e22fb!2sAv.%20Nereu%20Ramos%2C%203777D%20-%20Semin%C3%A1rio%2C%20Chapec%C3%B3%20-%20SC%2C%2089813-000!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr" width="100%" height="300" style="border:0;" allowfullscreen> 
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<section id="contato" class="container my-5">
+  <h2 class="text-center mb-4">Contato</h2>
+
+  <form id="formContato" class="w-75 mx-auto"
+        action="acoes.php?acao=contato"
+        method="POST">
+
+    <div class="mb-3">
+      <label class="form-label">Nome</label>
+      <input type="text" name="nome" class="form-control" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">E-mail</label>
+      <input type="email" name="email" class="form-control" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Tipo de Atendimento</label>
+      <select name="tipo" class="form-control" required>
+        <option value="">Selecione...</option>
+        <option value="suporte">Suporte</option>
+        <option value="comercial">Comercial</option>
+        <option value="parcerias">Parcerias</option>
+      </select>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Mensagem</label>
+      <textarea name="mensagem" class="form-control" rows="3" required></textarea>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Enviar</button>
+  </form>
+</section>
+
+<div id="alertaContato" class="alert alert-success text-center"
+     style="display:none; position:fixed; bottom:20px; left:50%; transform:translateX(-50%);
+     width:300px; z-index:9999; border-radius:10px;">
+  Mensagem enviada com sucesso!
+</div>
+
+<section id="depoimentos" class="bg-light py-5">
+  <div class="container">
+    <h2 class="text-center mb-4" style="color:black;">DEPOIMENTOS</h2>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card p-3">
+          <p>“Precisei ajustar um terno inteiro e ficou impecável!”</p>
+          <p><strong>Carlos Eduardo</strong></p>
+          <p>📅 12/07/2025</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card p-3">
+          <p>“Meu sapato favorito parecia novo após o reparo!”</p>
+          <p><strong>Ana Paula Martins</strong></p>
+          <p>📅 03/08/2025</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card p-3">
+          <p>“Jaqueta de couro com zíper novo, atendimento top.”</p>
+          <p><strong>Roberto Silveira</strong></p>
+          <p>📅 25/08/2025</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<a href="https://wa.me/5549999637594" target="_blank" class="whatsapp-float">
+  <img src="img/whatsapp.png" alt="WhatsApp" />
+</a>
+
+<footer class="bg-dark text-white text-center py-3"> 
+  © 2025 Chapecó Reparos - Desenvolvido por Pedro Thomas
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  const formContato = document.getElementById('formContato');
+
+  formContato.addEventListener('submit', function() {
+    const alerta = document.getElementById('alertaContato');
+    alerta.style.display = 'block';
+    setTimeout(() => { alerta.style.display = 'none'; }, 3000);
+  });
+</script>
+
+</body>
+</html>

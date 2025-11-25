@@ -1,0 +1,201 @@
+/* GERAL */
+body {
+  scroll-behavior: smooth;
+  background-color: #005574;
+  font-family: "Segoe UI", sans-serif;
+  color: #ffffff;
+}
+
+h2, h3, h4 {
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.img-fluid {
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+  transition: 0.3s ease-in-out;
+}
+.img-fluid:hover {
+  transform: scale(1.02);
+}
+
+iframe {
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* NAVBAR */
+.navbar {
+  border-bottom: 1px solid #000;
+  background-color: #ffffff;
+}
+
+.navbar-brand img { height: 70px; }
+
+.navbar .nav-link {
+  color: #000 !important;
+  transition: .3s;
+  padding: 8px 14px;
+  border-radius: 6px;
+}
+
+.navbar .nav-link:hover {
+  background-color: #005574;
+  color: #fff !important;
+}
+
+.navbar .login-btn {
+  background-color: #039bfa;
+  color: #fff !important;
+  border-radius: 6px;
+  padding: 8px 16px;
+  transition: .3s;
+  margin-left: 10px;
+}
+.navbar .login-btn:hover {
+  background-color: #0279be;
+}
+
+/* BANNERS */
+#carouselP {
+  border-bottom: 1px solid #000;
+}
+
+/* BOTÕES */
+.btn-primary {
+  background-color: #039bfa;
+  border: none;
+  font-weight: 600;
+  border-radius: 6px;
+  transition: .3s;
+}
+.btn-primary:hover {
+  background-color: #0279be;
+}
+
+.btn-danger {
+  background-color: #e53935;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+}
+.btn-danger:hover {
+  background-color: #b71c1c;
+}
+
+.btn-success {
+  background-color: #4caf50;
+  border: none;
+  font-weight: 600;
+  border-radius: 6px;
+}
+.btn-success:hover {
+  background-color: #388e3c;
+}
+
+/* FORMULÁRIOS */
+.form-control {
+  border-radius: 6px;
+  border: 1px solid #7bb8d4;
+}
+.form-control:focus {
+  border-color: #039bfa;
+  box-shadow: 0 0 6px rgba(3,155,250,0.6);
+}
+
+/* CONTAINERS */
+.container-box {
+  background: white;
+  color: black;
+  border-radius: 14px;
+  padding: 30px;
+  box-shadow: 0px 6px 30px rgba(0,0,0,0.25);
+  margin: 40px 0;
+}
+
+/* PÁGINAS DE SERVIÇO */
+.pagina-servico {
+  background-color: #005574;
+  font-family: Arial, sans-serif;
+  color: #333;
+  min-height: 100vh;
+  padding: 20px 0 40px 0;
+}
+
+.servico-container {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 30px;
+  max-width: 900px;
+  margin: 0 auto;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.titulo-servico {
+  font-weight: 700;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #005574;
+  text-align: center;
+}
+
+/* MODAL */
+.modal-content {
+  border-radius: 12px;
+  box-shadow: 0px 6px 25px rgba(0,0,0,0.3);
+}
+
+.modal-header {
+  border-bottom: 1px solid #ddd;
+  background-color: #005574;
+  color: white;
+}
+
+.modal-title { font-weight: 600; }
+
+.modal-body input,
+.modal-body textarea {
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  padding: 8px;
+  margin-bottom: 10px;
+}
+
+/* WHATSAPP FLOAT */
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.whatsapp-float img {
+  width: 60px;
+  height: 60px;
+  transition: transform .3s;
+}
+.whatsapp-float img:hover {
+  transform: scale(1.2);
+}
+
+.modal-content {
+  border-radius: 12px;
+}
+.modal-header {
+  border-bottom: 1px solid #ddd;
+}
+.modal-title {
+  font-weight: 600;
+}
+
+.modal-body input,
+.modal-body textarea {
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  padding: 8px;
+  margin-bottom: 10px;
+}

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Login - Chapecó Reparos</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body { background:#f5f5f5; }
+    .card { border-radius:12px; }
+    .btn-toggle { cursor:pointer; text-decoration:underline; }
+  </style>
+</head>
+
+<body>
+
+<div class="container d-flex justify-content-center align-items-center vh-100">
+  <div class="card p-4 w-100" style="max-width:420px;">
+
+    <a id="btnVoltar" href="index.html" class="btn btn-danger mb-3">← Voltar</a>
+
+    <h3 id="titulo" class="text-center">Login</h3>
+
+    <div id="msgErro" class="alert alert-danger text-center" style="display:none;"></div>
+
+    <form id="formLogin" action="acoes.php?acao=login" method="POST">
+      <div class="mb-3">
+        <label class="form-label">Usuário</label>
+        <input type="text" name="usuario" class="form-control" required>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Senha</label>
+        <input type="password" name="senha" class="form-control" required>
+      </div>
+
+      <div class="mb-2">
+        <input type="checkbox" onclick="toggleSenha()"> Mostrar senha
+      </div>
+
+      <button type="submit" class="btn btn-primary w-100">Entrar</button>
+
+      <p class="text-center mt-3">
+        Não tem conta?
+        <span class="text-primary btn-toggle" onclick="mostrarCadastro()">Cadastre-se</span>
+      </p>
+    </form>
+
+    <form id="formCadastro" action="acoes.php?acao=registrar" method="POST" style="display:none;">
+      <div class="mb-3">
+        <label class="form-label">Nome completo</label>
+        <input type="text" name="nome" class="form-control" required>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Usuário</label>
+        <input type="text" name="usuario" class="form-control" required>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Senha</label>
+        <input type="password" name="senha" class="form-control" required>
+      </div>
+
+      <button type="submit" class="btn btn-success w-100">Registrar</button>
+
+      <p class="text-center mt-3">
+        Já tem conta?
+        <span class="text-primary btn-toggle" onclick="mostrarLogin()">Fazer login</span>
+      </p>
+    </form>
+
+  </div>
+</div>
+
+<script>
+const formLogin = document.getElementById("formLogin");
+const formCadastro = document.getElementById("formCadastro");
+const titulo = document.getElementById("titulo");
+const btnVoltar = document.getElementById("btnVoltar");
+
+function mostrarCadastro() {
+  formLogin.style.display = 'none';
+  formCadastro.style.display = 'block';
+  titulo.innerText = 'Cadastro de Usuário';
+  btnVoltar.style.display = 'none';
+}
+
+function mostrarLogin() {
+  formLogin.style.display = 'block';
+  formCadastro.style.display = 'none';
+  titulo.innerText = 'Login';
+  btnVoltar.style.display = 'block';
+}
+
+const params = new URLSearchParams(window.location.search);
+const erro = params.get('erro');
+
+if (erro) {
+  const msg = document.getElementById("msgErro");
+
+  if (erro === "login_invalido") msg.innerText = "Usuário ou senha incorretos!";
+  if (erro === "usuario_existe") { msg.innerText = "Este usuário já existe!"; mostrarCadastro(); }
+  if (erro === "erro_cadastro") { msg.innerText = "Erro ao cadastrar. Tente novamente!"; mostrarCadastro(); }
+
+  msg.style.display = "block";
+
+  setTimeout(() => { window.location.href = "login.html"; }, 4000);
+}
+
+function toggleSenha() {
+  const campo = document.querySelector("input[name='senha']");
+  campo.type = campo.type === "password" ? "text" : "password";
+}
+</script>
+
+</body>
+</html>
